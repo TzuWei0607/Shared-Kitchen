@@ -1,0 +1,153 @@
+[
+  {
+    "name": "lunch_orders",
+    "fields": [
+      {
+        "name": "customer_name",
+        "type": "text",
+        "description": "\u5ba2\u6236\u59d3\u540d",
+        "options": null
+      },
+      {
+        "name": "phone_number",
+        "type": "text",
+        "description": "\u624b\u6a5f\u865f\u78bc (\u7528\u65bc\u67e5\u8a62)",
+        "options": null
+      },
+      {
+        "name": "order_type",
+        "type": "text",
+        "description": "\u8a02\u8cfc\u985e\u578b (daily/monthly)",
+        "options": [
+          "daily",
+          "monthly"
+        ]
+      },
+      {
+        "name": "selected_dates",
+        "type": "array",
+        "description": "\u8a02\u8cfc\u7684\u65e5\u671f\u5217\u8868 (YYYY-MM-DD)",
+        "options": null
+      },
+      {
+        "name": "total_amount",
+        "type": "number",
+        "description": "\u7e3d\u91d1\u984d",
+        "options": null
+      },
+      {
+        "name": "payment_status",
+        "type": "text",
+        "description": "\u4ed8\u6b3e\u72c0\u614b (\u672a\u4ed8\u6b3e/\u5df2\u4ed8\u6b3e)",
+        "options": null
+      },
+      {
+        "name": "linepay_time",
+        "type": "text",
+        "description": "LinePay \u4ed8\u6b3e\u6642\u9593",
+        "options": null
+      },
+      {
+        "name": "created_at",
+        "type": "datetime",
+        "description": "\u8a02\u55ae\u5efa\u7acb\u6642\u9593",
+        "options": null
+      },
+      {
+        "name": "dining_type",
+        "type": "text",
+        "description": "\u7528\u9910\u65b9\u5f0f (eat_in/take_out)",
+        "options": [
+          "eat_in",
+          "take_out"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "daily_limits",
+    "fields": [
+      {
+        "name": "date",
+        "type": "text",
+        "description": "\u65e5\u671f (YYYY-MM-DD)",
+        "options": null
+      },
+      {
+        "name": "limit_count",
+        "type": "number",
+        "description": "\u7576\u65e5\u4efd\u6578\u4e0a\u9650",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "daily_menus",
+    "fields": [
+      {
+        "name": "date",
+        "type": "text",
+        "description": "\u65e5\u671f (YYYY-MM-DD)",
+        "options": null
+      },
+      {
+        "name": "menu_description",
+        "type": "text",
+        "description": "\u9910\u9ede\u8aaa\u660e",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "daily_checkins",
+    "fields": [
+      {
+        "name": "date",
+        "type": "text",
+        "description": "\u65e5\u671f (YYYY-MM-DD)",
+        "options": null
+      },
+      {
+        "name": "order_id",
+        "type": "text",
+        "description": "\u8a02\u55ae ID",
+        "options": null
+      },
+      {
+        "name": "is_eaten",
+        "type": "bool",
+        "description": "\u662f\u5426\u5df2\u7528\u9910/\u53d6\u9910",
+        "options": null
+      }
+    ]
+  },
+  {
+    "name": "daily_expenses",
+    "fields": [
+      {
+        "name": "date",
+        "type": "text",
+        "description": "\u65e5\u671f (YYYY-MM-DD)",
+        "options": null
+      },
+      {
+        "name": "item_name",
+        "type": "text",
+        "description": "\u63a1\u8cb7\u9805\u76ee\u540d\u7a31",
+        "options": null
+      },
+      {
+        "name": "amount",
+        "type": "number",
+        "description": "\u91d1\u984d",
+        "options": null
+      },
+      {
+        "name": "purchaser",
+        "type": "text",
+        "description": "\u63a1\u8cb7\u4eba",
+        "options": null
+      }
+    ]
+  }
+]
